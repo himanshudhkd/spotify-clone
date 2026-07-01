@@ -1,0 +1,5 @@
+Put your .mp3 (or .wav / .ogg / .m4a) files in this folder.
+
+Then open script.js and add a matching entry to the SONGS array
+at the top of the file — see the README.md in the project root
+for a full walkthrough.

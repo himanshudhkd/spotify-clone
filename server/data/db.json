@@ -1,0 +1,8 @@
+{
+  "songs": [],
+  "playlists": [
+    { "id": "liked-songs", "name": "Liked Songs", "songIds": [], "isSystem": true },
+    { "id": "late-night-focus", "name": "Late Night Focus", "songIds": [], "isSystem": false }
+  ],
+  "likes": []
+}
